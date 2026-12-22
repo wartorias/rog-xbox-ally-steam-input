@@ -4,11 +4,17 @@ A CSS Loader theme for Bazzite that shows the ROG Xbox Ally in Steam’s control
 
 **AI disclosure — This adaptation was made 100% with AI (OpenAI Codex).** Codex produced the changes, documentation and package. The device owner tested the result on real hardware. The original artwork and base theme come from [Handheld Controller Glyphs](https://github.com/victor-borges/handheld-controller-glyphs) by Victor Borges.
 
-[Download the installable ZIP](https://github.com/wartorias/rog-xbox-ally-steam-input/raw/refs/heads/main/downloads/ROG-Xbox-Ally-Steam-Input-v1.0.zip) · [Report a problem](https://github.com/wartorias/rog-xbox-ally-steam-input/issues)
+[Download the installable ZIP (v1.1)](https://github.com/wartorias/rog-xbox-ally-steam-input/raw/refs/heads/main/downloads/ROG-Xbox-Ally-Steam-Input-v1.1.zip) · [Report a problem](https://github.com/wartorias/rog-xbox-ally-steam-input/issues)
+
+## New in v1.1
+
+Steam’s **Quick Settings** now shows **M2** on the left (L4) and **M1** on the right (R4). The unused L5 and R5 rows are hidden. Trackpad settings and game bindings stay unchanged.
+
+This screen uses a separate four-button grid. The rule matches Steam Deck-style paddle icons, so it can also affect other devices using that same grid. Disable the theme when editing a device that needs all four paddles.
 
 ## What changes
 
-Steam can identify the built-in controller as a ROG Xbox Ally and still show a generic controller drawing. This theme uses the Ally artwork and M1/M2 labels only within Steam’s `.controller_rog_ally` layout. It leaves navigation prompts under Steam’s control.
+Steam can identify the built-in controller as a ROG Xbox Ally and still show a generic controller drawing. This theme uses the Ally artwork within Steam’s `.controller_rog_ally` layout. It leaves navigation prompts under Steam’s control.
 
 The diagram follows the controller **selected for editing**. The footer follows the controller **used to navigate**. You can see PlayStation prompts while editing your Ally layout. Select the DualSense in Steam to edit its layout.
 

@@ -237,3 +237,17 @@ img[src="/steaminputglyphs/shared_rstick_touch.svg"] {
 }
 
 }
+
+/* Quick Settings uses a separate four-paddle grid outside .controller_rog_ally.
+   Match Steam Deck protocol glyphs only, never PlayStation or Xbox glyphs. */
+.acDmeCDM6Hc-:has(img[src$="/sd_l4.svg"]):has(img[src$="/sd_r4.svg"]) {
+    img[src$="/sd_l4.svg"] {
+        content: url("/themes_custom/ally-rc73ya-steam/assets/shared/m2-left.svg");
+    }
+    img[src$="/sd_r4.svg"] {
+        content: url("/themes_custom/ally-rc73ya-steam/assets/shared/m1-right.svg");
+    }
+    > .Panel:has(img:is([src$="/sd_l5.svg"], [src$="/sd_r5.svg"])) {
+        display: none !important;
+    }
+}
