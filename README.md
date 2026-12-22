@@ -1,22 +1,40 @@
 # ROG Xbox Ally · Steam Input
 
-A CSS Loader theme for Bazzite that shows the ROG Xbox Ally in Steam’s controller layout editor while preserving PlayStation prompts when you switch to a DualSense.
+**See your Xbox Ally in Steam’s layout editor and keep PlayStation button prompts when you pick up a DualSense.** This CSS Loader theme also replaces Steam’s four rear-button slots with the two buttons on the handheld.
 
-**AI disclosure — This adaptation was made 100% with AI (OpenAI Codex).** Codex produced the changes, documentation and package. The device owner tested the result on real hardware. The original artwork and base theme come from [Handheld Controller Glyphs](https://github.com/victor-borges/handheld-controller-glyphs) by Victor Borges.
+[Download v1.1 for CSS Loader](https://github.com/wartorias/rog-xbox-ally-steam-input/raw/refs/heads/main/downloads/ROG-Xbox-Ally-Steam-Input-v1.1.zip) · [Installation](#install) · [Report a problem](https://github.com/wartorias/rog-xbox-ally-steam-input/issues)
 
-[Download the installable ZIP (v1.1)](https://github.com/wartorias/rog-xbox-ally-steam-input/raw/refs/heads/main/downloads/ROG-Xbox-Ally-Steam-Input-v1.1.zip) · [Report a problem](https://github.com/wartorias/rog-xbox-ally-steam-input/issues)
+**Do I need Handheld Controller Glyphs?** No. You need **Decky Loader** and **CSS Loader**. The ZIP includes the artwork and icons. If you already have Handheld Controller Glyphs, leave it disabled. You can keep it installed.
 
-## New in v1.1
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wartorias/rog-xbox-ally-steam-input/main/ally-rc73ya-steam/assets/asus/rog-xbox-ally/controller.svg" width="460" alt="Xbox Ally illustration used in Steam's controller layout editor">
+</p>
 
-Steam’s **Quick Settings** now shows **M2** on the left (L4) and **M1** on the right (R4). The unused L5 and R5 rows are hidden. Trackpad settings and game bindings stay unchanged.
+## What you’ll see in Steam
 
-This screen uses a separate four-button grid. The rule matches Steam Deck-style paddle icons, so it can also affect other devices using that same grid. Disable the theme when editing a device that needs all four paddles.
+| Where to look | What happened on our Ally | With this theme |
+| --- | --- | --- |
+| A game’s **View Layout** screen | Steam listed the ASUS ROG Ally but drew a generic Steam Controller. | The diagram shows the Xbox Ally, including its screen and physical button positions. |
+| **Quick Settings → Back Grip Buttons** | Steam offered L4, R4, L5 and R5 for two physical buttons. | **M2** appears on the left and **M1** on the right. L5 and R5 are hidden. |
+| Navigation prompts after switching to a DualSense | The original theme kept showing Xbox icons. | Steam can show PlayStation symbols again, including × and ○. |
 
-## What changes
+Try this with both controllers connected. Open the Ally layout, then use the DualSense to navigate. The footer should switch to PlayStation symbols while the diagram still shows the Ally. **The footer follows your hands. The diagram follows the controller you chose to edit.** Select the DualSense tab to see its layout.
 
-Steam can identify the built-in controller as a ROG Xbox Ally and still show a generic controller drawing. This theme uses the Ally artwork within Steam’s `.controller_rog_ally` layout. It leaves navigation prompts under Steam’s control.
+## Where did this come from?
 
-The diagram follows the controller **selected for editing**. The footer follows the controller **used to navigate**. You can see PlayStation prompts while editing your Ally layout. Select the DualSense in Steam to edit its layout.
+The owner wanted the controller experience they remembered from Bazzite 43. We developed this adaptation on **Bazzite 45**. **No files were copied from Bazzite 43 or Handheld Daemon (HHD).** We could not establish which part of the older setup produced that appearance.
+
+- **Already on the handheld:** [Handheld Controller Glyphs v2.1](https://github.com/victor-borges/handheld-controller-glyphs) by Victor Borges, a theme for CSS Loader. We reused its Xbox Ally drawing, button artwork and relevant CSS under the MIT license.
+- **Changed here:** The original theme applied replacements across controller types. We scoped the layout artwork and icons to Steam’s `.controller_rog_ally` view so the DualSense can use Steam’s own prompts. Version 1.1 adds a separate rule for the rear-button grid in Quick Settings.
+- **Separate device setup:** On our unit, OpenGamepadUI had been emulating a DualSense Edge. Switching the InputPlumber target to `deck-uhid` made Steam identify the integrated controller as a ROG Xbox Ally. The theme only changes what Steam draws. It does not configure emulation, remap M1/M2, restore HHD, change the physical menu shortcuts or modify in-game prompts.
+
+**AI disclosure:** This adaptation was made **100% with AI (OpenAI Codex)**. Codex wrote the changes, documentation and packaging. The owner tested the result on physical hardware. The original artwork and base theme are credited to Victor Borges.
+
+## Before installing
+
+Check the name of the built-in controller in Steam. If it appears as a DualSense or generic Xbox controller, resolve device identification first. Installing CSS alone cannot change that name.
+
+The Quick Settings rule matches a four-button grid with Steam Deck-style icons. If you edit another device with that same grid and need all four paddles, disable the theme temporarily. Trackpad settings and saved bindings are unchanged.
 
 ## Install
 
